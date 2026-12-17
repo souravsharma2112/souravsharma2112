@@ -2,15 +2,15 @@
 
 <!-- Animated Typing Header -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=38BDF8&center=true&vCenter=true&width=680&lines=Hi%2C+I'm+Sourav+Kumar+%F0%9F%91%8B;Frontend+%26+React+Native+Developer;Building+Next.js+Web+Apps+%26+Offline-First+Mobile+Apps;TypeScript+%E2%80%A2+TanStack+Query+%E2%80%A2+Redux+%E2%80%A2+Node.js" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+Sourav+Kumar+%F0%9F%91%8B;Frontend+%26+React+Native+Dev;Next.js+%E2%80%A2+React+%E2%80%A2+TypeScript;Offline-First+Mobile+Apps" alt="Typing SVG" />
 </a>
 
 ### Frontend & Mobile App Developer • Crafting Fast, Scalable Web & React Native Experiences
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://srvportfolio-opal.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://srvportfolio.vercel.app)
 [![GitHub](https://img.shields.io/badge/GitHub-souravsharma2112-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/souravsharma2112)
 [![X](https://img.shields.io/badge/X-@souravkr__12-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/souravkr_12)
-[![Email](https://img.shields.io/badge/Email-souravsharma3909%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:souravsharma3909@gmail.com)
+[![Email](https://img.shields.io/badge/Email-souravsharma2102%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:[EMAIL_ADDRESS])
 
 </div>
 
@@ -94,7 +94,7 @@ I'm **Sourav Kumar** (`@souravsharma2112`), a **Frontend & React Native Develope
       <h3>📚 <a href="https://github.com/souravsharma2112/meriPustak">MeriPustak — Online Bookstore</a></h3>
       <p>Responsive e-commerce web storefront for browsing and purchasing books with clean UI, cart flows, and fast Vite bundling (also explored in a MERN version).</p>
       <p>
-        <a href="https://meri-pustak.vercel.app">🌐 Live Demo</a> •
+        <a href="https://meripustak.vercel.app/">🌐 Live Demo</a> •
         <b>Tech:</b> React, Vite, JavaScript, Tailwind CSS, Bootstrap
       </p>
     </td>
@@ -147,11 +147,6 @@ I'm **Sourav Kumar** (`@souravsharma2112`), a **Frontend & React Native Develope
 ## 🤝 Let's Connect!
 
 I'm always open to collaborating on **React Native apps**, **Next.js web products**, and **full-stack TypeScript** projects.
-
-- 🌐 **Portfolio:** [srvportfolio-opal.vercel.app](https://srvportfolio-opal.vercel.app)
-- 🐦 **X (Twitter):** [@souravkr_12](https://x.com/souravkr_12)
-- 📫 **Email:** [souravsharma3909@gmail.com](mailto:souravsharma3909@gmail.com)
-- 💬 **Open for:** Frontend / React Native roles, freelance builds, and open-source collaboration.
 
 <div align="center">
   <sub><i>"Always learning. Always building. Always improving."</i></sub>
